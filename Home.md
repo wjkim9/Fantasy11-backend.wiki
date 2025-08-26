@@ -9,8 +9,8 @@
 
 ## 👥 MLB 팀원 소개
 
-| 이름 | GitHub URL | 소개 메시지 |
-|:------:|:-------------:|:-------------:|
+| 이름 | GitHub URL |
+|:------:|:-------------:|
 | 👑 김재현 | [Kim-Jaehyun0328](https://github.com/Kim-Jaehyun0328) |
 | 🐽 최휘 | [hwichoi0317](https//github.com/hwichoi0317) |
 | 🧠 김재혁 | [jaehyeok-code](https://github.com/jaehyeok-code) |
