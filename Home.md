@@ -1,29 +1,31 @@
+아래처럼 문장 다듬고, 팀 표는 **가로형**으로 바꿔봤어.
+
+---
 
 ## Fantasy11은 어떤 서비스인가요?
 
-- `Fantasy11`은 가상 축구 드래프트 게임 서비스 입니다.
-- 축구 드래프트 합니다.
-- 점수 비교 합니다.
+* **Fantasy11**은 가상의 선수 드래프트로 스쿼드를 구성해 경쟁하는 **축구 판타지 드래프트 게임**입니다.
+* 매 라운드 **선수를 드래프트**해 팀을 꾸리고,
+* **실제 경기 데이터**를 기반으로 점수를 집계해 **순위를 겨룹니다**.
 
 <br/>
 
 ## 👥 MLB 팀원 소개
 
-| 이름 | GitHub URL |
-|:------:|:-------------:|
-| 👑 김재현 | [Kim-Jaehyun0328](https://github.com/Kim-Jaehyun0328) |
-| 🐽 최휘 | [hwichoi0317](https//github.com/hwichoi0317) |
-| 🧠 김재혁 | [jaehyeok-code](https://github.com/jaehyeok-code) |
-| 🕊 김영민 | [roode1017](https://github.com/roode1017) |
-| ⚙️ 김원중 | [wjkim9](https://github.com/wjkim9) |
+|                         👑 김재현                        |                     🐽 최휘                     |                       🧠 김재혁                      |                   🕊 김영민                  |                ⚙️ 김원중               |
+| :---------------------------------------------------: | :-------------------------------------------: | :-----------------------------------------------: | :---------------------------------------: | :---------------------------------: |
+| [Kim-Jaehyun0328](https://github.com/Kim-Jaehyun0328) | [hwichoi0317](https://github.com/hwichoi0317) | [jaehyeok-code](https://github.com/jaehyeok-code) | [roode1017](https://github.com/roode1017) | [wjkim9](https://github.com/wjkim9) |
 
 <br/>
 
 ## 프로젝트는 어떻게 진행했나요?
 
-- 프로젝트 전체 과정을 `GitHub` 내에서 관리하려고 노력했어요.
-  - 🔗 [MLB Organization](https://github.com/MLB-FPL)
-- 효율적인 협업을 위해 컨벤션을 정했어요.
-  - 그라운드 룰, 커밋 컨벤션, 이슈 컨벤션, PR 컨벤션 등 최대한 자세히 규칙을 정했어요.
-  - [[📜 협업 가이드|📜-협업-가이드]]
+* 프로젝트 전 과정을 **GitHub Organization**에서 이슈·PR 중심으로 관리했어요.
 
+  * 🔗 [MLB Organization](https://github.com/MLB-FPL)
+* 효율적인 협업을 위해 **컨벤션**을 수립하고 일관되게 적용했어요.
+
+  * 그라운드 룰, 커밋/이슈/PR 컨벤션 등
+  * \[\[📜 협업 가이드|📜-협업-가이드]]
+
+원하는 톤 더 있으면 말해줘—예: 더 캐주얼/더 포멀, 혹은 항목별로 아이콘 추가 등!
