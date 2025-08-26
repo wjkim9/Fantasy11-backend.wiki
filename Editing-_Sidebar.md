@@ -6,7 +6,7 @@
 
 ## 💾 개발 기록
 
-- [[📑 API 명세서|http://localhost:8080/swagger-ui/index.html#/]]
+- [[📑 API 명세서|https://wjkim9.github.io/fantasy11/swagger.html#/]]
 - [[🍥 와이어 프레임|🍥-와이어-프레임]]
 - [[📚 ERD 정보|📚-ERD-정보]]
 - [[⚙️ 적용 기술|⚙️-적용-기술]]
