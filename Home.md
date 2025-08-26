@@ -1,1 +1,32 @@
-Welcome to the Fantasy11-backend wiki!
+
+## Fantasy11은 어떤 서비스인가요?
+
+- `Fantasy11`은 축구 드래프트 게임 서비스 입니다.
+- 축구 드래프트 합니다.
+- 점수 비교 합니다.
+
+> `???` 기능에 대한 자세한 설명은 [사용 설명서](https://github.com/MLB-FPL/MLB-backend/wiki/%F0%9F%92%A1-%EC%82%AC%EC%9A%A9-%EC%84%A4%EB%AA%85%EC%84%9C) 문서를 확인해주세요.
+
+<br/>
+
+## 👥 MLB 팀원 소개
+
+| 이름 | GitHub URL | 소개 메시지 |
+|:------:|:-------------:|:-------------:|
+| 👑 김재현 | [Kim-Jaehyun0328](https://github.com/Kim-Jaehyun0328) | |
+| 🐽 최휘 | [hwichoi0317](https//github.com/hwichoi0317) |  |
+| 🧠 김재혁 | [jaehyeok-code](https://github.com/jaehyeok-code) | 기술 문서 덕후, Git Convention을 사랑하는 백엔드 설계자. 📐<br>“깃은 저에게 맡겨주십시오!” |
+| 🕊 김영민 | [roode1017](https://github.com/roode1017) | 막내 |
+| ⚙️ 김원중 | [wjkim9](https://github.com/wjkim9) | 오늘도 성장한다. |
+
+<br/>
+
+## 프로젝트는 어떻게 진행했나요?
+
+- 프로젝트 전체 과정을 `GitHub` 내에서 관리하려고 노력했어요.
+  - 백로그 등록 → Issue 등록 → Pull Request → CI/CD 동작 → 배포 완료 과정을 따랐어요.
+  - 🔗 [MLB Organization](https://github.com/MLB-FPL)
+- 효율적인 협업을 위해 컨벤션을 정했어요.
+  - 그라운드 룰, 커밋 컨벤션, 이슈 컨벤션, PR 컨벤션 등 최대한 자세히 규칙을 정했어요.
+  - [[📜 협업 가이드|📜-협업-가이드]]
+
